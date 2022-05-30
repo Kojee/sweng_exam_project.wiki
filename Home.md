@@ -1,1 +1,11 @@
-Welcome to the sweng_exam_project wiki!
+TODO:
+1. Come installare e lanciare il software
+    - Spiegare passo passo come installare il Java Runtime Environment https://www.java.com/it/download/manual.jsp
+    - Spiegare come scaricare il codice sorgente dalla repo => `git clone https://github.com/Kojee/sweng_exam_project.git` o scaricando lo zip https://github.com/Kojee/sweng_exam_project/archive/refs/heads/main.zip
+    - Come compilare il sorgente per creare un file jar. I file sorgente si troveranno nella cartella /src/main/java. Quindi dopo aver scaricato il sorgente ed essersi posizionati con il CMD nella cartella della repository, lanciando il comando j`ar cvf Manifest.txt  TrustedService.jar /src/main/java/*`, dovrebbe venir creato un file `TrustedService.jar`
+    - Come eseguire il .jar: da cmd `java -jar TrustedService.jar`
+2. Panoramica realizzazione
+    1. Puoi prendere un po' le note presenti nei vari diagrammi e fare un riassunto. Se ci sono dubbi chiedi pure. Aggiungiamo poi una parte relativa alla realizzazione concreta del programma e alla stesura di test.
+3. Riutilizzazione librerie esistenti:
+    - GSON per parsing risultato richieste HTTP
+    - Swing per composizione GUI
