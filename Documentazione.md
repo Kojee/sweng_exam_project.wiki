@@ -67,5 +67,14 @@ Per eseguire i file .jar conviene impostare le variabili d'ambiente di Windows
 - verificare la corretta installazione e la versione con il comando `$ javac - version`
 
 # Download codice sorgente
+## Tramite Git Bash
+- inserire da riga di comando su Git Bash il seguente codice: `git clone https://github.com/Kojee/sweng_exam_project.git`  
+La cartella verrà scaricata automaticamente.  
+
+## Tramite file ZIP
+- scaricare dal seguente link `https://github.com/Kojee/sweng_exam_project/archive/refs/heads/main.zip` ed estrarre la cartella  
+All'interno della cartella è incluso il file `.jar` per eseguire il software, nel caso in cui si voglia compilare il file sorgente per ricreare il file eseguire le seguenti istruzioni...
+
+
 
 
